@@ -1,0 +1,252 @@
+body {
+
+	font-family:"Lato", san-serif;
+
+	padding:0px 50px;
+
+    margin:0 auto;	
+
+}
+
+header{
+
+	font-size:italic;
+
+height:100%;
+
+float:center;
+
+padding-bottom: 40px;
+
+
+}
+
+.logo{
+
+width:50%;
+
+height:50%;
+
+float: center;
+
+padding-bottom:4px;
+
+}
+
+nav{
+
+width:100%;
+
+background-color:#475993;
+
+margin:0 auto;
+
+color:#475993;
+
+padding-top:10px;
+
+padding-bottom:50px;
+
+border-radius: 15px;
+
+text-align:center;
+font-size: 30px;
+
+}
+a{
+	color: white;
+}
+
+.nav li {
+
+display: inline-block;
+
+padding: 0px 10px;
+
+}
+
+.nav ul{
+
+margin-left:20px;
+
+}
+
+.nav a:link, .nav a:visited{
+
+text-decoration:none;
+
+color:white;
+
+font-size: 25px;
+
+float:center;
+
+}
+
+.nav a:hover {
+
+color:#475993;
+
+background-color:white;
+
+border-radius:15px;
+
+padding:0px 15px;
+
+}
+
+footer{
+
+	text-align:center;
+
+	color:white;
+
+	background:#475993;
+
+	padding-top:2px;
+
+	padding-bottom: 2px;
+
+    border:10px solid #475993;
+
+	border-radius:15px;
+
+	margin-top:150px;
+
+	font-size:20px;	
+
+}
+
+table,td{
+
+	font-size:20px;
+
+	text-align:center;
+
+	line-height: 1.8;
+
+	margin: 10px;
+
+	padding: auto;
+
+}
+
+img {
+
+	border-radius: 10px;
+
+	margin-left:5px;
+
+	margin-right:5px;
+
+	margin-top:5px;
+
+}
+
+button{
+
+	background-color:white;
+
+	border: 2px solid #475993;
+
+	border-radius:15px;
+
+	color:#475993;
+
+	text-align:center;
+
+	padding:10px;
+
+	cursor:pointer;
+
+	transition-duration:0.5s;
+
+}
+
+button:hover{
+
+background-color: #475993;
+
+color:white;	
+
+}
+
+.box1{
+
+	background:#fee4d1;
+
+	border:1px solid #fee4d1;
+
+	border-radius:12px;
+
+	font-size:15px;
+
+	line-height:1.8;
+
+	text-align: center;
+
+	padding-left:10px;
+
+	padding-right:10px;
+
+
+}
+
+.box2{
+
+	background:#8FAFE3;
+
+	border:1px solid #8FAFE3;
+
+	font-size:15px;
+
+	border-radius:12px;
+
+	line-height:1.8;
+
+	text-align: center;
+
+	padding-left:10px;
+
+	padding-right:10px;
+
+	margin-left:15px;
+
+	margin-right:15px;
+
+
+}
+
+.box3{
+
+	background:#B5E0B4;
+
+	border:1px solid #B5E0B4;
+
+	font-size:15px;
+
+	border-radius:12px;
+
+	line-height:1.8;
+
+	text-align: center;
+
+	padding-left:10px;
+
+	padding-right:10px;
+
+
+}
+
+section {
+
+	display:flex;
+	
+	
+	
+
+
+
+}
+
+ 
